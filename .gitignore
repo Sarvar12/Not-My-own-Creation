@@ -1,0 +1,10 @@
+# Public repo: publish only the bot code. Everything else (paper PDF, data, report, notes) stays local.
+*
+!.gitignore
+!orb.py
+!test_orb.py
+!.github/
+!.github/workflows/
+!.github/workflows/orb-paper.yml
+!logs/
+!logs/paper_log.csv
