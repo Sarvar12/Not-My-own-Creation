@@ -28,3 +28,4 @@ time_et,event,symbol,side,qty,price,stop,target,equity,note
 2026-12-23 15:59:46,day-end,TQQQ,,,,,,90371.2,no trade today
 2026-12-24 14:15:23,skip,TQQQ,,,,,,,"started after 9:40 ET (PC off or asleep?), signal is stale"
 2026-12-24 15:57:54,day-end,TQQQ,,,,,,90371.2,no trade today
+2026-12-25 14:01:23,skip,TQQQ,,,,,,,market closed today
